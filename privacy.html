@@ -30,7 +30,7 @@ footer a{color:var(--mute)}
 <nav><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://www.youtube.com/@tenhourroom">YouTube</a></nav></header>
 <main>
 <h1 style="font-size:42px">Privacy Policy</h1>
-<p class="small">Last updated 1 December 2026</p>
+<p class="small">Last updated 6 December 2026</p>
 <p>This policy covers the Ten Hour Room website and the Ten Hour Room uploader, a script the channel owner runs on
 their own computer to manage the Ten Hour Room YouTube channel.</p>
 
@@ -46,8 +46,10 @@ reachable over the internet.</p>
 
 <h2>What it accesses, and why</h2>
 <ul>
-<li><strong>The owner's Google sign-in (OAuth).</strong> Permission requested: "Manage your YouTube videos"
-(<code>youtube.upload</code>) only, used to upload videos, set their thumbnails and schedule them on this channel.</li>
+<li><strong>The owner's Google sign-in (OAuth).</strong> Two permissions: "Manage your YouTube videos"
+(<code>youtube.upload</code>), used to upload videos, set their thumbnails and schedule them on this channel; and
+"View YouTube Analytics reports for your YouTube content" (<code>yt-analytics.readonly</code>), read-only, used to see
+how this channel's own videos are watched. Neither can edit or delete anything already published.</li>
 <li><strong>Public YouTube data, read with an API key:</strong> search results and public statistics (views, publish date,
 length, title, channel name) for searches about sleep and focus sound, and this channel's public uploads list.</li>
 </ul>
@@ -56,6 +58,8 @@ length, title, channel name) for searches about sleep and focus sound, and this 
 <ul>
 <li>The sign-in token and API key, in files on the owner's computer readable only by the owner's user account.</li>
 <li>The IDs, links and publish dates of this channel's own uploads, in a local log.</li>
+<li>This channel's own analytics totals (per video, per traffic source and per country, never per viewer), refreshed
+daily on the owner's computer.</li>
 <li>Aggregated numbers per format (for example, the median daily views of recent brown-noise uploads). The raw API
 results behind them are overwritten at every refresh and never kept longer than 30 days.</li>
 </ul>
